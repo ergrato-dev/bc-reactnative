@@ -93,6 +93,8 @@ Ver instrucciones completas: [3-proyecto/README.md](3-proyecto/README.md)
 |:--|--:|
 | [Semana 07 — Persistencia Local](../week-07-persistencia_local/README.md) | [Semana 09 — Animaciones Básicas](../week-09-animaciones_basicas/README.md) |
 
+🚑 **Cierre de trimestre:** [Reto final — Rescate de app](../reto-final/README.md)
+
 <!-- nav:start -->
 
 ---

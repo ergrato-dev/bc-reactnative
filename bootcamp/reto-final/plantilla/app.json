@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Rescate __DOMINIO__",
+    "slug": "reto-__SLUG__",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}

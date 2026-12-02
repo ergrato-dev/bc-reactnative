@@ -84,6 +84,11 @@ bootcamp/week-XX-tema_principal/
 - 📝 **Evaluación**: Evidencias de conocimiento, desempeño y producto
 - 🎓 **Recursos**: Glosarios, referencias y material complementario
 
+### 🚑 Reto final de trimestre
+
+Al cerrar la semana 8: [**Rescate de app**](bootcamp/reto-final/README.md), un reto gamificado de
+3.5 horas que repasa las semanas 1 a 8 sobre una app generada a partir de tu dominio.
+
 ---
 
 ## 🛠️ Stack Tecnológico

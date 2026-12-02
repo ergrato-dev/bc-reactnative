@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rescate de app — presentación</title>
+<style>
+  :root { --bg:#0d1117; --panel:#161b22; --borde:#30363d; --texto:#e6edf3; --tenue:#8b949e; --ok:#3fb950; --xp:#d29922; --acento:#58a6ff; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; height:100%; background:var(--bg); color:var(--texto); font-family: system-ui, sans-serif; }
+  section { display:none; position:absolute; inset:0; padding:6vh 8vw; flex-direction:column; justify-content:center; gap:2.5vh; font-size:clamp(16px, 2.2vw, 30px); }
+  section.activa { display:flex; }
+  h1 { font-size:3.2em; margin:0; } h2 { font-size:2em; margin:0; color:var(--xp); }
+  p, ul, ol { margin:0; } li { margin:.4em 0; }
+  .etq { color:var(--acento); text-transform:uppercase; letter-spacing:.1em; font-size:.8em; }
+  .grande { font-size:1.15em; line-height:1.5; } .tenue { color:var(--tenue); }
+  b { color:var(--xp); font-weight:600; }
+  code { background:var(--panel); border:1px solid var(--borde); border-radius:6px; padding:.05em .35em; font-size:.9em; }
+  .pasos { display:grid; grid-template-columns:repeat(2, 1fr); gap:1.2em; }
+  .pasos div, .tarjeta { background:var(--panel); border:1px solid var(--borde); border-radius:12px; padding:.9em 1.1em; line-height:1.5; }
+  .pasos span { display:block; color:var(--tenue); margin-top:.4em; }
+  .cols { display:grid; grid-template-columns:1fr 1fr; gap:1.2em; } .cols.tres { grid-template-columns:repeat(3, 1fr); text-align:center; }
+  .cita { font-style:italic; }
+  table { border-collapse:collapse; font-size:.85em; } td, th { padding:.3em 1.2em .3em 0; text-align:left; border-bottom:1px solid var(--borde); }
+  th { color:var(--tenue); font-weight:400; } tr.jefe td { color:var(--xp); font-weight:600; }
+  .niveles { list-style:none; padding:0; } .niveles span { display:inline-block; width:3.5em; color:var(--xp); font-weight:600; }
+  .chips { display:flex; flex-wrap:wrap; gap:.5em; align-content:flex-start; font-size:.75em; }
+  .chips span { background:var(--panel); border:1px solid var(--borde); border-radius:1em; padding:.3em .8em; } .chips .oro { border-color:var(--xp); }
+  footer { position:fixed; bottom:2vh; left:0; right:0; display:flex; justify-content:space-between; padding:0 8vw; color:var(--tenue); font-size:14px; }
+  .barra { position:fixed; top:0; left:0; height:4px; background:var(--xp); transition:width .3s; }
+</style>
+</head>
+<body>
+<div class="barra" id="barra"></div>
+<main>
+<section>
+<p class="etq">Reto final de trimestre · React Native</p>
+<h1>🚑 Rescate de app</h1>
+<p class="grande">La startup de <b>tu dominio</b> presenta su app a inversionistas en 3.5 horas.<br>El dev anterior renunció… y dejó trampas por todo el código.</p>
+<p class="tenue">3.5 horas · individual · formativo</p>
+</section>
+<section>
+<h2>Tu misión</h2>
+<ul class="grande">
+<li>Rescatar una app Expo <b>de tu dominio</b>: tu entidad, tus campos, tu API</li>
+<li>Desactivar <b>8 trampas</b>, una por cada semana: Flexbox, listas, navegación, Zustand, TanStack Query, formularios, persistencia y autenticación</li>
+<li>Y resistir al <b>jefe final</b> 👾 en plena demo</li>
+</ul>
+<p class="tenue">Todo lo que viste de la semana 1 a la 8, en una sola app.</p>
+</section>
+<section>
+<h2>Cómo se juega</h2>
+<div class="pasos">
+<div><code>node reto.mjs iniciar "Mi dominio"</code><span>Eliges tu entidad y sus campos; se crea <code>partida/</code></span></div>
+<div><code>node reto.mjs api</code><span>La API de tu dominio, en su propia terminal</span></div>
+<div><code>cd partida &amp;&amp; pnpm web</code><span>Tu app en el navegador</span></div>
+<div><code>node reto.mjs verificar</code><span>Revisa tu código y lo que tu app le pidió a la API: suma XP</span></div>
+</div>
+<p class="tenue">Repite: leer el síntoma en <code>FICHA.md</code> → arreglar → verificar.</p>
+</section>
+<section>
+<h2>Tu app es única</h2>
+<p class="grande">Tu dominio decide los nombres, el puerto… <b>y qué trampas te tocan</b>.</p>
+<div class="cols">
+<div class="tarjeta"><b>Veterinaria</b> · <code>/mascotas</code><br>keys repetidas en la lista<br>navega a una ruta que no existe<br>el campo <code>edad</code> nunca valida<br>token sin <code>Bearer</code></div>
+<div class="tarjeta"><b>Óptica</b> · <code>/monturas</code><br>el buscador no deja escribir<br><code>route.params</code> sin <code>id</code><br>Guardar se salta la validación<br>el refresh no guarda los tokens</div>
+</div>
+<p class="tenue">Copiar el código de tu vecino no pasa las verificaciones: ni los nombres ni las trampas coinciden.</p>
+</section>
+<section>
+<h2>Las misiones</h2>
+<table>
+<tr><th>#</th><th>Misión</th><th>Semana</th><th>XP</th></tr>
+<tr><td>1</td><td>🧱 Tarjeta en forma</td><td>1</td><td>100</td></tr>
+<tr><td>2</td><td>📜 Lista y buscador</td><td>2</td><td>100</td></tr>
+<tr><td>3</td><td>🧭 Rutas perdidas</td><td>3</td><td>100</td></tr>
+<tr><td>4</td><td>🐻 Estrella rebelde</td><td>4</td><td>100</td></tr>
+<tr><td>5</td><td>📡 Datos frescos</td><td>5</td><td>100</td></tr>
+<tr><td>6</td><td>📝 Formulario blindado</td><td>6</td><td>100</td></tr>
+<tr><td>7</td><td>💾 Memoria de favoritos</td><td>7</td><td>100</td></tr>
+<tr><td>8</td><td>🔐 Sesión inmortal</td><td>8</td><td>100</td></tr>
+<tr class="jefe"><td>👾</td><td>La API hostil</td><td>1-8</td><td>200</td></tr>
+</table>
+</section>
+<section>
+<h2>Pistas: úsalas sin miedo</h2>
+<p class="grande"><code>node reto.mjs pista 3</code></p>
+<div class="cols tres">
+<div class="tarjeta"><b>Pista 1</b><br>−10 XP<br><span class="tenue">por dónde mirar</span></div>
+<div class="tarjeta"><b>Pista 2</b><br>−20 XP<br><span class="tenue">qué concepto repasar</span></div>
+<div class="tarjeta"><b>Pista 3</b><br>−40 XP<br><span class="tenue">tu trampa, con nombre y archivo</span></div>
+</div>
+<p class="tenue">Atascarse 30 minutos cuesta más que una pista. El objetivo es avanzar.</p>
+</section>
+<section>
+<h2>Niveles e insignias</h2>
+<div class="cols">
+<div><ol class="niveles">
+<li><span>0</span> 🐣 Becario de rescate</li><li><span>250</span> 🔧 Dev en apuros</li><li><span>500</span> 🚀 Dev de confianza</li><li><span>800</span> 🦸 Héroe del sprint</li><li><span>1000</span> 🏆 Leyenda de la demo</li>
+</ol></div>
+<div class="chips">
+<span>🧱 Maestro Flexbox</span><span>📜 Domador de listas</span><span>🧭 Navegante</span><span>🐻 Oso de Zustand</span><span>📡 Señal clara</span><span>📝 Validador</span><span>💾 Memoria de elefante</span><span>🔐 Guardián de tokens</span><span>👾 Cazajefes</span>
+<span class="oro">🎯 Francotirador</span><span class="oro">⚡ Relámpago +50</span><span class="oro">📓 Cronista</span>
+</div></div>
+<p class="tenue">Tu marcador vive dentro de tu app: pestaña 🎮 <b>Panel del jugador</b>… si la encuentras.</p>
+</section>
+<section>
+<h2>👾 El jefe final</h2>
+<p class="grande">Con las misiones 5 y 8 superadas: <code>node reto.mjs jefe</code></p>
+<ul class="grande">
+<li>Los tokens pasan a durar <b>15 segundos</b></li>
+<li>Respuestas lentas y <b>errores 500</b> al azar</li>
+<li>Tu app debe seguir funcionando sin que el público lo note</li>
+<li>Menos de 10 minutos = ⚡ <b>Relámpago</b></li>
+</ul>
+<p class="tenue">Hay una trampa escondida que solo aparece cuando llega el jefe.</p>
+</section>
+<section>
+<h2>La bitácora</h2>
+<p class="grande">Cada misión exige <b>15 palabras tuyas</b> en <code>partida/bitacora.md</code>, con algo de tu dominio.</p>
+<div class="tarjeta cita">“La lista de <b>mascotas</b> usaba el nombre como key y había dos ‘Mascota Audaz’; React mezclaba las filas. Cambié <code>keyExtractor</code> al <code>id</code>.”</div>
+<p class="tenue">Con tus palabras. Sin bitácora, la misión no cuenta.</p>
+</section>
+<section>
+<h2>Agenda</h2>
+<table>
+<tr><td>0:00</td><td>Arranque: iniciar, API, app y ficha</td></tr>
+<tr><td>0:15</td><td>Misiones 1 y 2</td></tr>
+<tr><td>0:50</td><td>Misiones 3 y 4</td></tr>
+<tr><td>1:30</td><td>☕ Pausa</td></tr>
+<tr><td>1:40</td><td>Misiones 5 y 6</td></tr>
+<tr><td>2:25</td><td>Misiones 7 y 8</td></tr>
+<tr><td>3:05</td><td>👾 Jefe final</td></tr>
+<tr><td>3:20</td><td>Informe y entrega</td></tr>
+</table>
+</section>
+<section>
+<h2>Reglas y entrega</h2>
+<ul class="grande">
+<li>Individual: conversar ideas sí, trabajar en la app de otro no</li>
+<li>Datos sintéticos de tu dominio, nunca personales</li>
+<li>No edites <code>partida/.reto/</code> ni <code>src/config.ts</code></li>
+<li>Al final: <code>node reto.mjs informe</code> y entregas <code>informe-&lt;slug&gt;.md</code> <b>sin editarlo</b> (lleva sello)</li>
+</ul>
+<p class="tenue">Es formativo: no suma nota, muestra qué reforzar antes de la fase avanzada.</p>
+</section>
+<section>
+<h1>¿Listos?</h1>
+<p class="grande"><code>cd bootcamp/reto-final</code><br><code>node reto.mjs iniciar "Mi dominio"</code></p>
+<p class="tenue">Primero, una demo de 5 minutos.</p>
+</section>
+</main>
+<footer><span>← → o espacio para avanzar · F pantalla completa</span><span id="num"></span></footer>
+<script>
+  // Diapositivas: flechas, espacio, clic o #N en la URL. Sin dependencias.
+  const s = document.querySelectorAll('section');
+  let i = 0;
+  function ir(n) {
+    i = Math.max(0, Math.min(s.length - 1, n));
+    s.forEach((x, k) => x.classList.toggle('activa', k === i));
+    document.getElementById('num').textContent = (i + 1) + ' / ' + s.length;
+    document.getElementById('barra').style.width = ((i + 1) / s.length * 100) + '%';
+    history.replaceState(null, '', '#' + (i + 1));
+  }
+  addEventListener('keydown', (e) => {
+    if (['ArrowRight', 'PageDown', ' '].includes(e.key)) ir(i + 1);
+    else if (['ArrowLeft', 'PageUp'].includes(e.key)) ir(i - 1);
+    else if (e.key === 'Home') ir(0);
+    else if (e.key === 'End') ir(s.length - 1);
+    else if (e.key === 'f' || e.key === 'F') document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen();
+  });
+  addEventListener('click', (e) => ir(e.clientX > innerWidth / 3 ? i + 1 : i - 1));
+  ir((parseInt(location.hash.slice(1)) || 1) - 1);
+</script>
+</body>
+</html>
