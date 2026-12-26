@@ -146,3 +146,9 @@ que esta política, prevalecen.
 ## 📚 Declaración de autoría de este material
 
 La norma también vale para quien escribe el bootcamp. Este material se elaboró con asistencia de IA generativa. El historial de commits registra la participación de Claude (Anthropic). El autor del bootcamp responde por su contenido.
+
+---
+
+| ← Anterior | Siguiente → |
+|:---|---:|
+| [Inicio](../README.md) | [Plantilla USO-IA.md](plantillas/USO-IA.md) |
