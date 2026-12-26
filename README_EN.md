@@ -45,6 +45,22 @@ React Native with Expo is the most productive stack for building cross-platform 
 
 ---
 
+<!-- uso-ia:inicio -->
+## 🤖 AI Use and Academic Integrity
+
+> [!IMPORTANT]
+> **You may use AI, but you must disclose and cite it.** Every submission includes a `USO-IA.md` file,
+> even if you did not use AI. Submissions without it are not graded. Concealing AI use is treated as
+> plagiarism.
+
+- 📜 [AI use policy](docs/uso-de-ia.md) (in Spanish): what to disclose, how to cite it and how it affects grading.
+- 📝 [`USO-IA.md` template](docs/plantillas/USO-IA.md) (in Spanish): copy it into every submission.
+
+This material was developed with the assistance of generative AI. The commit history records the participation of Claude (Anthropic). The bootcamp author is responsible for its content.
+<!-- uso-ia:fin -->
+
+---
+
 ## 🗓️ Bootcamp Structure
 
 |         Stage          | Weeks  | Hours | Main Topics                                                |

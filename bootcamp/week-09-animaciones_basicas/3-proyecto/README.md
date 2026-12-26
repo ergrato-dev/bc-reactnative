@@ -6,6 +6,12 @@ Añade animaciones fluidas a la app de tu dominio usando `Animated API` y `Layou
 
 ---
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo
 
 Integrar animaciones con `Animated API` en la app de tu dominio: el mínimo son **2 animaciones** (entrada en Detail + spring en card); el resto son extras.

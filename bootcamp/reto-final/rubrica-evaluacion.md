@@ -5,6 +5,13 @@
 Evaluación **formativa**: el reto no suma a la nota. Sirve para que el aprendiz y el instructor vean
 qué temas de las semanas 1 a 8 están firmes antes de la fase avanzada y cuáles reforzar.
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Condición para evaluar:** la entrega incluye `USO-IA.md` completo, según la
+> [política de uso de IA](../../docs/uso-de-ia.md). Si falta, se devuelve sin nota y se puede corregir una vez. Ocultar
+> el uso de IA se trata como plagio. Declararlo no baja la nota.
+<!-- uso-ia:fin -->
+
 ## Competencias y evidencias
 
 | Competencia | Misión | Evidencia en el informe |

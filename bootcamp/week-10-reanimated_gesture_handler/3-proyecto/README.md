@@ -4,6 +4,12 @@
 
 > 🔧 Requiere prebuild / dev client (Reanimated 4 + Gesture Handler): debe estar **listo antes de la clase** y no cuenta dentro de los 180 min.
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo
 
 Migrar la semana anterior de `Animated API` a **Reanimated 4** e integrar **React Native Gesture Handler** con gestos Pan, Tap y (opcionalmente) Pinch aplicados a tu dominio asignado.
